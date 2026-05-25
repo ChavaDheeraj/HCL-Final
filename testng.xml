@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM
+"https://testng.org/testng-1.0.dtd">
+
+<suite name="99AcresSuite">
+
+    <test name="PropertySearchTest">
+
+        <classes>
+
+            <class name=
+            "tests.PropertySearchTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
